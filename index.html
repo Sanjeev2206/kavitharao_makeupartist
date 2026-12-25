@@ -133,6 +133,17 @@
     <a href="https://www.instagram.com/kavitharao_makeupartist/" target="_blank" rel="noopener">@kavitharao_makeupartist ↗</a>
     <p>© <span id="year">2026</span> Studio by Kavitha Rao. All rights reserved.</p>
   </footer>
+  <div class="floating-contact" aria-label="Quick contact">
+    <a class="float-whatsapp" href="https://wa.me/919676118533" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp · 9676118533</a>
+    <a class="float-instagram" href="https://www.instagram.com/kavitharao_makeupartist/?hl=en" target="_blank" rel="noopener" aria-label="Visit Instagram">Instagram</a>
+  </div>
+  <style>
+    .floating-contact{position:fixed;right:20px;bottom:22px;z-index:1000;display:flex;align-items:center;gap:9px}
+    .floating-contact a{display:inline-flex;align-items:center;justify-content:center;padding:13px 17px;border-radius:999px;color:#fff;font:600 11px "DM Sans",sans-serif;letter-spacing:.3px;box-shadow:0 5px 20px rgba(40,25,20,.22);transition:transform .2s,filter .2s}
+    .floating-contact a:hover{transform:translateY(-3px);filter:brightness(1.08)}
+    .float-whatsapp{background:#218b58}.float-instagram{background:#8f3d45}
+    @media(max-width:520px){.floating-contact{right:12px;bottom:14px;gap:7px}.floating-contact a{padding:12px 13px;font-size:10px}}
+  </style>
   <script>
     (function () {
       const carousel = document.getElementById('workCarousel');
